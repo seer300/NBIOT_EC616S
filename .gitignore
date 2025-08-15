@@ -1,0 +1,6 @@
+PLAT/prebuild/PS/lib/keil/libps.lib
+PLAT/out/
+*.pdf
+*.o
+*.pyc
+**/.vscode/
