@@ -1,0 +1,5 @@
+PLAT/out/
+*.pdf
+*.o
+*.pyc
+**/.vscode/

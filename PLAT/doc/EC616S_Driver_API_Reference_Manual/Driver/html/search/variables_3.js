@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['callback',['callback',['../structLPUSART__TX__DMA.html#a6c7a95afa1025469cd177c3a9273fb5d',1,'LPUSART_TX_DMA::callback()'],['../structLPUSART__RX__DMA.html#a6c7a95afa1025469cd177c3a9273fb5d',1,'LPUSART_RX_DMA::callback()'],['../structUSART__TX__DMA.html#a6c7a95afa1025469cd177c3a9273fb5d',1,'USART_TX_DMA::callback()'],['../structUSART__RX__DMA.html#a6c7a95afa1025469cd177c3a9273fb5d',1,'USART_RX_DMA::callback()']]],
+  ['cb_5fevent',['cb_event',['../bsp__i2c_8h.html#ac41d776fd28a680877368574695fc1f2',1,'I2C_CTRL::cb_event()'],['../bsp__lpusart_8h.html#ae9224409e22ab596b7f93b9e1227bc8a',1,'LPUSART_INFO::cb_event()'],['../bsp__spi_8h.html#a049833051c7a79c62b1f5c561c77cdfb',1,'SPI_INFO::cb_event()'],['../bsp__usart_8h.html#ae9224409e22ab596b7f93b9e1227bc8a',1,'USART_INFO::cb_event()']]],
+  ['cb_5firq',['cb_irq',['../bsp__i2c_8h.html#afd87ca053c57af0832e86ca409f32b7a',1,'I2C_IRQ::cb_irq()'],['../bsp__lpusart_8h.html#afd87ca053c57af0832e86ca409f32b7a',1,'LPUSART_IRQ::cb_irq()'],['../bsp__spi_8h.html#afd87ca053c57af0832e86ca409f32b7a',1,'SPI_IRQ::cb_irq()'],['../bsp__usart_8h.html#afd87ca053c57af0832e86ca409f32b7a',1,'USART_IRQ::cb_irq()']]],
+  ['channel',['channel',['../structLPUSART__TX__DMA.html#a03fe01ef77c3b6080c0b0f2d91522c27',1,'LPUSART_TX_DMA::channel()'],['../structLPUSART__RX__DMA.html#a03fe01ef77c3b6080c0b0f2d91522c27',1,'LPUSART_RX_DMA::channel()'],['../structUSART__TX__DMA.html#a03fe01ef77c3b6080c0b0f2d91522c27',1,'USART_TX_DMA::channel()'],['../structUSART__RX__DMA.html#a03fe01ef77c3b6080c0b0f2d91522c27',1,'USART_RX_DMA::channel()']]],
+  ['channelconfig',['channelConfig',['../group__adc__interface__gr.html#a2459c25ece77471e27895aaadaf1b2d7',1,'adc_config_t']]],
+  ['checksum',['checkSum',['../plat__config_8h.html#a273a976065fcec7735c8116953cb9435',1,'plat_config.h']]],
+  ['clockdivider',['clockDivider',['../group__adc__interface__gr.html#a667b01d61f17d227aa6da1cc4d65d55f',1,'adc_config_t']]],
+  ['clocksource',['clockSource',['../group__adc__interface__gr.html#abb717a0d55441793260e635ba3706839',1,'adc_config_t::clockSource()'],['../group__timer__interface__gr.html#a11bfa4599df1ec0db4ea3eff706b4e4f',1,'timer_config_t::clockSource()']]],
+  ['cmdr',['CMDR',['../group__dma__interface__gr.html#ad9fc73b0e3d61162e85d6adefd1d2271',1,'dma_descriptor_t']]],
+  ['cnt',['cnt',['../batmon__ec616s_8h.html#a052c6d6c4fd9b6fe5b2c4330b1376e57',1,'BatMonInfo_t::cnt()'],['../bsp__i2c_8h.html#a884497f3269a8ae82bcd0a4814997702',1,'I2C_CTRL::cnt()']]],
+  ['co_5fusart_5fdma_5frx',['co_usart_dma_rx',['../bsp__lpusart_8h.html#a56056706599e4f947ac20e47d1ea103e',1,'LPUSART_RESOURCES']]],
+  ['co_5fusart_5fdma_5ftx',['co_usart_dma_tx',['../bsp__lpusart_8h.html#a03df2be89355811f80b99428f91619c6',1,'LPUSART_RESOURCES']]],
+  ['co_5fusart_5firq',['co_usart_irq',['../bsp__lpusart_8h.html#a9a9d879a819850d9e6361d713e95ea1b',1,'LPUSART_RESOURCES']]],
+  ['co_5fusart_5fregs',['co_usart_regs',['../bsp__lpusart_8h.html#a6319e461b2ec09bf5ec8875cc08008cb',1,'LPUSART_RESOURCES']]],
+  ['con_5faa',['con_aa',['../bsp__i2c_8h.html#abb203cc16a2b7298cf5beefd0dc1f63d',1,'I2C_CTRL']]],
+  ['config',['config',['../plat__config_8h.html#ae3232c0d61b51e1dc0d84e444292d7ae',1,'plat_config.h']]],
+  ['control',['Control',['../group__i2c__interface__gr.html#a5e96d73d3a3c366aba50bf5304edb029',1,'ARM_DRIVER_I2C::Control()'],['../group__spi__interface__gr.html#a5e96d73d3a3c366aba50bf5304edb029',1,'ARM_DRIVER_SPI::Control()'],['../group__usart__interface__gr.html#a5e96d73d3a3c366aba50bf5304edb029',1,'ARM_DRIVER_USART::Control()']]],
+  ['controlsetting',['controlSetting',['../group__hal__uart__interface__gr.html#a4f9b88a95b98d44789fb6f1b76bbe06e',1,'hal_uart_hardware_config_t']]],
+  ['core_5fregs',['core_regs',['../bsp__lpusart_8h.html#a6675b0ff01bba462ce8b3a53755c6fe9',1,'LPUSART_RESOURCES']]],
+  ['ctrl',['ctrl',['../bsp__i2c_8h.html#a5a446925a1291755e8dc00abbbf0cfd4',1,'I2C_RESOURCES']]],
+  ['cts',['cts',['../group__usart__interface__gr.html#a0a4ccfb729b3a40a5fd611021268c262',1,'ARM_USART_MODEM_STATUS::cts()'],['../group__usart__interface__gr.html#a0a4ccfb729b3a40a5fd611021268c262',1,'ARM_USART_CAPABILITIES::cts()']]]
+];

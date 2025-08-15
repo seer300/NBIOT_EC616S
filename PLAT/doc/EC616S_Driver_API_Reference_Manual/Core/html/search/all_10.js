@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['sar',['SAR',['../structI2C__TypeDef.html#a22bdbf75ae65978c11416cf9ab9b131b',1,'I2C_TypeDef']]],
+  ['scr',['SCR',['../structI2C__TypeDef.html#a72c7b32ca511f833283e4dd6c63a7704',1,'I2C_TypeDef::SCR()'],['../structLPUSARTAON__TypeDef.html#a00cdc6b7291c83f8d6782393563dfd5f',1,'LPUSARTAON_TypeDef::SCR()'],['../structUSART__TypeDef.html#ae8cf4b4c907884e164657b84167a2f31',1,'USART_TypeDef::SCR()']]],
+  ['spi',['SPI',['../group__SPI.html',1,'']]],
+  ['spi0',['SPI0',['../group__SPI.html#gaf26e39c91b262cc480085abcc450d3d5',1,'ec616s.h']]],
+  ['spi0_5fbase_5faddr',['SPI0_BASE_ADDR',['../group__BASE__ADDR.html#gab01c0bf45f92131c444196eb762c49c0',1,'ec616s.h']]],
+  ['spi1',['SPI1',['../group__SPI.html#gad483be344a28ac800be8f03654a9612f',1,'ec616s.h']]],
+  ['spi1_5fbase_5faddr',['SPI1_BASE_ADDR',['../group__BASE__ADDR.html#gae8d3966b8f3f2cd9771a8bff397c6794',1,'ec616s.h']]],
+  ['spi_5finstance_5fnum',['SPI_INSTANCE_NUM',['../group__SPI.html#ga2fc6137a6ac5f2359c1ccce96ec045e2',1,'ec616s.h']]],
+  ['spi_5ftypedef',['SPI_TypeDef',['../structSPI__TypeDef.html',1,'']]],
+  ['sr',['SR',['../structLPUSARTAON__TypeDef.html#afc704b409e321475af2aaff097cb71be',1,'LPUSARTAON_TypeDef::SR()'],['../structSPI__TypeDef.html#a33f3dd6a505d06fe6c466b63be451891',1,'SPI_TypeDef::SR()']]],
+  ['stat',['STAT',['../structWDT__TypeDef.html#adf288801f1c42ab6e8265098a260add2',1,'WDT_TypeDef']]],
+  ['status',['STATUS',['../structADC__TypeDef.html#a48cdef058741bcf443d7c36fe7fdf186',1,'ADC_TypeDef']]],
+  ['str',['STR',['../structI2C__TypeDef.html#ad22d6f272ba14654b44dc3e27227a7ea',1,'I2C_TypeDef']]],
+  ['svcall_5firqn',['SVCall_IRQn',['../group__Interrupt__number__definiton.html#gga7e1129cd8a196f4284d41db3e82ad5c8a4ce820b3cc6cf3a796b41aadc0cf1237',1,'ec616s.h']]],
+  ['swgenirq',['SWGENIRQ',['../structXIC__TypeDef.html#aacaa367be4e2089813e3137187657f66',1,'XIC_TypeDef']]],
+  ['systick_5firqn',['SysTick_IRQn',['../group__Interrupt__number__definiton.html#gga7e1129cd8a196f4284d41db3e82ad5c8a6dbff8f8543325f3474cbae2446776e7',1,'ec616s.h']]]
+];

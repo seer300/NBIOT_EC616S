@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['main_5fentry',['main_entry',['../ec__main_8c.html#a6a5d1c60a0cfcf6c11b6c930fccc7b62',1,'ec_main.c']]],
+  ['make_5fclock_5fsel_5fvalue',['MAKE_CLOCK_SEL_VALUE',['../group__clock__interface__gr.html#gabe7359ec8782849a2a90a097e57ee142',1,'clock_ec616s.h']]],
+  ['masterreceive',['MasterReceive',['../group__i2c__interface__gr.html#a14b9319ae4830c98759e46119d7e8d80',1,'ARM_DRIVER_I2C']]],
+  ['mastertransmit',['MasterTransmit',['../group__i2c__interface__gr.html#a6ffcdd9c71d368c66fe07e553ce8cc23',1,'ARM_DRIVER_I2C']]],
+  ['match0',['match0',['../group__timer__interface__gr.html#aa030e77206dc6105fc07b15a5fee926f',1,'timer_config_t']]],
+  ['match1',['match1',['../group__timer__interface__gr.html#a9ba32b2ddf6b2388ac4b99031ed54354',1,'timer_config_t']]],
+  ['match2',['match2',['../group__timer__interface__gr.html#a11a75157b598acd52c5514f619a8153b',1,'timer_config_t']]],
+  ['max_5fnum_5fxic_5fint',['MAX_NUM_XIC_INT',['../group__xic__interface__gr.html#gab302a73199835b3e1f70f6380897ef3f',1,'ic_ec616s.h']]],
+  ['max_5fsleep_5fstate',['MAX_SLEEP_STATE',['../group__slpman__interface__gr.html#gga011a655466b3e659f7b669305ba73080a62be976039b9d036ef6ff0381948c0b2',1,'slpman_ec616s.h']]],
+  ['microwire',['microwire',['../group__spi__interface__gr.html#a9b4e858eb1d414128994742bf121f94c',1,'ARM_SPI_CAPABILITIES']]],
+  ['min',['MIN',['../Driver__Common_8h.html#a3acffbd305ee72dcd4593c0d8af64a4f',1,'Driver_Common.h']]],
+  ['misc',['misc',['../group__gpio__interface__gr.html#a3e4ebe27abd916bfaad31bbbad0679f9',1,'gpio_pin_config_t']]],
+  ['mode',['mode',['../group__wdt__interface__gr.html#a9959bdd3aaaf3ea2de601b4002df2124',1,'wdt_config_t::mode()'],['../bsp__lpusart_8h.html#a6b29e4f37f4482274af785ad5ffe96a7',1,'LPUSART_INFO::mode()'],['../bsp__spi_8h.html#a6b29e4f37f4482274af785ad5ffe96a7',1,'SPI_INFO::mode()'],['../bsp__usart_8h.html#a6b29e4f37f4482274af785ad5ffe96a7',1,'USART_INFO::mode()'],['../group__i2c__interface__gr.html#a6b29e4f37f4482274af785ad5ffe96a7',1,'ARM_I2C_STATUS::mode()']]],
+  ['mode_5ffault',['mode_fault',['../bsp__spi_8h.html#a42271148498ae163b5bee42cb99bb47b',1,'SPI_STATUS::mode_fault()'],['../group__spi__interface__gr.html#aeaf54ec655b7a64b9e88578c5f39d4e3',1,'ARM_SPI_STATUS::mode_fault()']]],
+  ['mux',['mux',['../group__pad__interface__gr.html#a1bbf5452e9391aa9e0786a521374f5fa',1,'pad_config_t']]],
+  ['myuart_5fthread',['myUART_Thread',['../USART__Demo_8c.html#ad386351f18b23010bdf062343a5e9da3',1,'USART_Demo.c']]],
+  ['myusart_5fcallback',['myUSART_callback',['../USART__Demo_8c.html#ad57f3ffcacaa6c1f306c29b037af52a9',1,'USART_Demo.c']]]
+];

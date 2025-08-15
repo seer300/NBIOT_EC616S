@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['dar',['DAR',['../group__dma__interface__gr.html#ab409d052e7a184d36b412e665a1e079a',1,'dma_descriptor_t']]],
+  ['data',['data',['../bsp__i2c_8h.html#abe222f6d3581e7920dcad5306cc906a8',1,'I2C_CTRL']]],
+  ['data_5flost',['data_lost',['../bsp__spi_8h.html#a7954c9b0a6b542b8bfd2a9504bdd8b2c',1,'SPI_STATUS::data_lost()'],['../group__spi__interface__gr.html#a9675630df67587ecd171c7ef12b9d22a',1,'ARM_SPI_STATUS::data_lost()']]],
+  ['data_5fwidth',['data_width',['../bsp__spi_8h.html#a138ef01d0684d0ef0dd3df4bc5440216',1,'SPI_INFO']]],
+  ['datawidth',['dataWidth',['../group__dma__interface__gr.html#ac5c8792db0bc1029320762621994e0b3',1,'dma_transfer_config']]],
+  ['dcd',['dcd',['../group__usart__interface__gr.html#aa56a9ad6e266df78157f0e04feb4b78c',1,'ARM_USART_MODEM_STATUS::dcd()'],['../group__usart__interface__gr.html#aa56a9ad6e266df78157f0e04feb4b78c',1,'ARM_USART_CAPABILITIES::dcd()']]],
+  ['def_5fval',['def_val',['../bsp__spi_8h.html#a3b07ba3ae8138af559360313d00fb7bd',1,'SPI_TRANSFER_INFO']]],
+  ['descriptor',['descriptor',['../structLPUSART__RX__DMA.html#a112b201a5d354a4891aac3588d8ff92d',1,'LPUSART_RX_DMA::descriptor()'],['../structSPI__DMA.html#a112b201a5d354a4891aac3588d8ff92d',1,'SPI_DMA::descriptor()'],['../structUSART__RX__DMA.html#a112b201a5d354a4891aac3588d8ff92d',1,'USART_RX_DMA::descriptor()']]],
+  ['direction',['direction',['../group__i2c__interface__gr.html#a2148ffb99828aeaced6a5655502434ac',1,'ARM_I2C_STATUS']]],
+  ['dma',['dma',['../bsp__i2c_8h.html#ace850095e0fad1cf7bbdf5906a9b64a2',1,'I2C_RESOURCES::dma()'],['../bsp__spi_8h.html#a734c85b0df5b763235acb6ee14249e86',1,'SPI_RESOURCES::dma()']]],
+  ['dma_5frx',['dma_rx',['../bsp__lpusart_8h.html#ab2d0e24829812c668244b002b86201fc',1,'LPUSART_RESOURCES::dma_rx()'],['../bsp__usart_8h.html#a3f82d0e5fc61425cbbc02bc27bf63cef',1,'USART_RESOURCES::dma_rx()']]],
+  ['dma_5ftx',['dma_tx',['../bsp__usart_8h.html#a7473c2085a29baedc1581d475c4b100b',1,'USART_RESOURCES']]],
+  ['driver_5fusart0',['Driver_USART0',['../bsp_8c.html#a9b43f761dece6b23140eb2f1ad972b43',1,'bsp.c']]],
+  ['driver_5fusart1',['Driver_USART1',['../bsp_8c.html#a60568f8c1f57ff5f93991a8528350f98',1,'bsp.c']]],
+  ['driver_5fusart3',['Driver_USART3',['../USART__Demo_8c.html#a8701ce1ef88993be9e424a992b8e132c',1,'USART_Demo.c']]],
+  ['drv',['drv',['../group__common__drv__gr.html#adcd153bc4507926c792e86ebe74e6455',1,'ARM_DRIVER_VERSION']]],
+  ['drv_5fvote_5fslp_5fbitmap',['drv_vote_slp_bitmap',['../group__slpman__interface__gr.html#a9d47b7262b0c7d82ed10b73ef65c896e',1,'slpManDrvVote_t']]],
+  ['dsr',['dsr',['../group__usart__interface__gr.html#a437895b17519a16f920ae07461dd67d2',1,'ARM_USART_MODEM_STATUS::dsr()'],['../group__usart__interface__gr.html#a437895b17519a16f920ae07461dd67d2',1,'ARM_USART_CAPABILITIES::dsr()']]],
+  ['dtr',['dtr',['../group__usart__interface__gr.html#aa3cc092c82fdc3e5e6646460be6ae9fd',1,'ARM_USART_CAPABILITIES']]],
+  ['dump_5fval',['dump_val',['../bsp__spi_8h.html#a0d9686da56527eed951fda2ec69753cf',1,'SPI_TRANSFER_INFO']]],
+  ['dumptoatport',['dumpToATPort',['../plat__config_8h.html#a70e2d15935115adf33029a5ebca613e8',1,'plat_config.h']]],
+  ['dutycyclepercent',['dutyCyclePercent',['../group__timer__interface__gr.html#adf9851c3ce0b5866a3a936e9fe521854',1,'timer_pwm_config_t']]]
+];

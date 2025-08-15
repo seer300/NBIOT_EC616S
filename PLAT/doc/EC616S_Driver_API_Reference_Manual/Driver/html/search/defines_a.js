@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['plat_5fcode_5fin_5fram',['PLAT_CODE_IN_RAM',['../Driver__Common_8h.html#a8e9ddf86616d2bcb27804e07d5f420c9',1,'Driver_Common.h']]],
+  ['plat_5fcode_5fin_5fram_5fpre1',['PLAT_CODE_IN_RAM_PRE1',['../Driver__Common_8h.html#af3cdf8d61a851496784c450ed34e2f22',1,'Driver_Common.h']]],
+  ['plat_5fcode_5fin_5fram_5fpre2',['PLAT_CODE_IN_RAM_PRE2',['../Driver__Common_8h.html#a563ac632146e4f07b802ff084e8e0863',1,'Driver_Common.h']]],
+  ['pmu_5fdefault_5fbl_5ftime',['PMU_DEFAULT_BL_TIME',['../slpman__ec616s_8h.html#a8f0e91ec8cfcf964319fbd5474f98def',1,'slpman_ec616s.h']]],
+  ['pmu_5fflash_5fwrite_5ftime_5f2sector_5fdft',['PMU_FLASH_WRITE_TIME_2SECTOR_DFT',['../slpman__ec616s_8h.html#a410bb7db6cb62ca80985500f4d726bb0',1,'slpman_ec616s.h']]],
+  ['pmu_5fflash_5fwrite_5ftime_5f2sector_5fgd',['PMU_FLASH_WRITE_TIME_2SECTOR_GD',['../slpman__ec616s_8h.html#a222e03c1d4bc9ac676240d5398a3c2a2',1,'slpman_ec616s.h']]],
+  ['pmu_5fflash_5fwrite_5ftime_5f2sector_5fxmc',['PMU_FLASH_WRITE_TIME_2SECTOR_XMC',['../slpman__ec616s_8h.html#a720c5051856ffaac4bfc84dfc04b8089',1,'slpman_ec616s.h']]],
+  ['pmu_5fposthib_5fexpected_5fcode_5frunning_5ftime',['PMU_POSTHIB_EXPECTED_CODE_RUNNING_TIME',['../slpman__ec616s_8h.html#a01ca7f053770f51ce173ca42673a1d7a',1,'slpman_ec616s.h']]],
+  ['pmu_5fpostslp2_5fexpected_5fcode_5frunning_5ftime',['PMU_POSTSLP2_EXPECTED_CODE_RUNNING_TIME',['../slpman__ec616s_8h.html#abc0db082485702c670ab4517f167b66a',1,'slpman_ec616s.h']]],
+  ['pmu_5fpostslp_5fexpected_5fcode_5frunning_5ftime',['PMU_POSTSLP_EXPECTED_CODE_RUNNING_TIME',['../slpman__ec616s_8h.html#af73e0dc083464aa1e08248b21e7abaae',1,'slpman_ec616s.h']]],
+  ['pmu_5fprehib_5fexpected_5fcode_5frunning_5ftime',['PMU_PREHIB_EXPECTED_CODE_RUNNING_TIME',['../slpman__ec616s_8h.html#a3285ff16887eaf86f336f9d19350536e',1,'slpman_ec616s.h']]],
+  ['pmu_5fpreslp2_5fexpected_5fcode_5frunning_5ftime',['PMU_PRESLP2_EXPECTED_CODE_RUNNING_TIME',['../slpman__ec616s_8h.html#a8c9cab05ba75901a5d5295c8307f600a',1,'slpman_ec616s.h']]],
+  ['pmu_5fpreslp_5fexpected_5fcode_5frunning_5ftime',['PMU_PRESLP_EXPECTED_CODE_RUNNING_TIME',['../slpman__ec616s_8h.html#a11b59af2f5acc4e5c82fd4004d8a1369',1,'slpman_ec616s.h']]],
+  ['pmu_5fworth_5fhib_5ftime',['PMU_WORTH_HIB_TIME',['../slpman__ec616s_8h.html#a7920b6e6382a9cd56f0d18412740d745',1,'slpman_ec616s.h']]],
+  ['pmu_5fworth_5fsleep_5ftime',['PMU_WORTH_SLEEP_TIME',['../slpman__ec616s_8h.html#a5e257625092d16b3bb8f74447cf03be2',1,'slpman_ec616s.h']]],
+  ['pmu_5fworth_5fslp2_5ftime',['PMU_WORTH_SLP2_TIME',['../slpman__ec616s_8h.html#ab9f9e4fdf56036cab3c4d6b7c7f68ce7',1,'slpman_ec616s.h']]]
+];
